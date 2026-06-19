@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "353255054174",
+    "project_id": "flutter-pasarela-de-pagos",
+    "storage_bucket": "flutter-pasarela-de-pagos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353255054174:android:5d8fb6f1a81153d3db4dcf",
+        "android_client_info": {
+          "package_name": "com.example.flutter_pasarela_pagos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeezF-lQ7Dg6tmlEcTKOhSelOkppkeZNw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353255054174:android:3702246298234c57db4dcf",
+        "android_client_info": {
+          "package_name": "com.example.pasarela_pagos_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeezF-lQ7Dg6tmlEcTKOhSelOkppkeZNw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
